@@ -1,12 +1,12 @@
 # ⏳ Awesome Long-Running AI Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-21-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
 
 A curated list of long-running AI agents - OpenClaw, Hermes Agent, Codex, Devin, Manus and more persistent, always-on and background agents that keep working for hours or days, plus the durable frameworks that keep them alive.
 
 ## Why This List
 
-AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 20 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 21 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -46,6 +46,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [Lindy](https://www.lindy.ai) | AI employees that run inbox, meeting and CRM routines on schedules and triggers. |
 | [Grok](https://grok.com) | xAI assistant with Grok Bot, persistent bots that run routines on their own cloud computer. |
 | [Perplexity](https://www.perplexity.ai) | AI answer engine with Computer, an agent that runs multi-step research and work tasks in the cloud. |
+| [Claude Duet](https://claude.com/product/claude-duet) | Anthropic proactive work agent on its own cloud computer that briefs you each morning and keeps working on tasks while you are away. |
 
 ## Durable Agent Frameworks
 
