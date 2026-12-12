@@ -1,2 +1,66 @@
-# awesome-long-running-ai-agents
-A curated list of 20 long-running AI agents - OpenClaw, Hermes Agent, Codex, Devin, Manus and more persistent, always-on and background agents that keep working for hours or days.
+# ⏳ Awesome Long-Running AI Agents
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
+
+A curated list of long-running AI agents - OpenClaw, Hermes Agent, Codex, Devin, Manus and more persistent, always-on and background agents that keep working for hours or days, plus the durable frameworks that keep them alive.
+
+## Why This List
+
+AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 20 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
+
+## Contents
+
+- Always-On Personal Agents
+- Background Coding Agents
+- Cloud Agents That Keep Working
+- Durable Agent Frameworks
+- Contributing
+- License
+
+## Always-On Personal Agents
+
+| Tool | What it does |
+| --- | --- |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Open-source personal AI assistant that runs on your own devices with memory, skills and scheduled jobs across chat apps. |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Open-source self-improving agent with persistent memory, scheduled automations and a messaging gateway. |
+| [Letta](https://github.com/letta-ai/letta) | Open-source platform for stateful agents with long-term memory that learn and persist across sessions. |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | Open-source personal agent framework with persistent memory, sub-agents and its own computer tools. |
+| [Khoj](https://github.com/khoj-ai/khoj) | Open-source personal AI second brain with custom agents and scheduled automations over your docs and the web. |
+
+## Background Coding Agents
+
+| Tool | What it does |
+| --- | --- |
+| [Codex](https://chatgpt.com/codex) | OpenAI coding agent that runs long tasks in the cloud, including persistent mode for work that takes hours. |
+| [Devin](https://devin.ai) | Autonomous AI software engineer that takes tickets and works in its own cloud workspace. |
+| [GitHub Copilot coding agent](https://github.com/features/copilot) | Background coding agent that takes a GitHub issue and opens a pull request while you do other work. |
+| [Cursor Cloud Agents](https://cursor.com) | Cloud coding agents that clone your repo into isolated VMs and work on branches in the background. |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source platform for AI software development agents you can run on your own hardware or cloud. |
+
+## Cloud Agents That Keep Working
+
+| Tool | What it does |
+| --- | --- |
+| [Manus](https://manus.im) | General AI agent with a persistent cloud computer that plans and builds finished work for you. |
+| [Genspark](https://www.genspark.ai) | AI workspace with a Super Agent and Claw, an always-on agent on a dedicated cloud computer. |
+| [Lindy](https://www.lindy.ai) | AI employees that run inbox, meeting and CRM routines on schedules and triggers. |
+| [Grok](https://grok.com) | xAI assistant with Grok Bot, persistent bots that run routines on their own cloud computer. |
+| [Perplexity](https://www.perplexity.ai) | AI answer engine with Computer, an agent that runs multi-step research and work tasks in the cloud. |
+
+## Durable Agent Frameworks
+
+| Tool | What it does |
+| --- | --- |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Open-source framework for stateful agents with checkpointing, so long runs can pause and resume. |
+| [Temporal](https://temporal.io) | Durable execution platform that keeps long-running agent workflows alive through crashes and waits. |
+| [Inngest](https://www.inngest.com) | Durable workflow platform that checkpoints each agent step and resumes after failures. |
+| [DBOS](https://www.dbos.dev) | Durable execution library that stores workflow state in Postgres and resumes from the last step. |
+| [Restate](https://restate.dev) | Durable execution engine that journals each step so long-running agents survive crashes and deploys. |
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first: one clean line per entry, a real link that loads, and only long-running, persistent, always-on or background AI agents.
+
+## License
+
+[CC0-1.0](LICENSE) - free to use, copy and share.
