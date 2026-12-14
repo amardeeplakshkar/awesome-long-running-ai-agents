@@ -1,12 +1,12 @@
 # ⏳ Awesome Long-Running AI Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-25-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
 
 A curated list of long-running AI agents - OpenClaw, Hermes Agent, Codex, Devin, Manus and more persistent, always-on and background agents that keep working for hours or days, plus the durable frameworks that keep them alive.
 
 ## Why This List
 
-AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 23 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 25 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -27,6 +27,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [Agent Zero](https://github.com/agent0ai/agent-zero) | Open-source personal agent framework with persistent memory, sub-agents and its own computer tools. |
 | [Khoj](https://github.com/khoj-ai/khoj) | Open-source personal AI second brain with custom agents and scheduled automations over your docs and the web. |
 | [OpenAI Dots](https://openai.com/index/introducing-dots/) | Always-on personal agents in ChatGPT that keep working toward goals between conversations, now with their own Dotmail email address. |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Apache-2.0 chat app where each bot is a persistent agent with its own model, computer, connected apps and schedules. |
 
 ## Background Coding Agents
 
@@ -48,6 +49,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [Grok](https://grok.com) | xAI assistant with Grok Bot, persistent bots that run routines on their own cloud computer. |
 | [Perplexity](https://www.perplexity.ai) | AI answer engine with Computer, an agent that runs multi-step research and work tasks in the cloud. |
 | [Claude Duet](https://claude.com/product/claude-duet) | Anthropic proactive work agent on its own cloud computer that briefs you each morning and keeps working on tasks while you are away. |
+| [Qoder Bot](https://blog.qoder.com/qbot-launch) | Always-on AI team from Qoder that splits goals across specialist bots on a cloud computer and keeps scheduled work running while your PC is off. |
 
 ## Durable Agent Frameworks
 
