@@ -1,12 +1,12 @@
 # ⏳ Awesome Long-Running AI Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-28-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
 
 A curated list of long-running AI agents - OpenClaw, Hermes Agent, Codex, Devin, Manus and more persistent, always-on and background agents that keep working for hours or days, plus the durable frameworks that keep them alive.
 
 ## Why This List
 
-AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 28 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 30 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -29,6 +29,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [OpenAI Dots](https://openai.com/index/introducing-dots/) | Always-on personal agents in ChatGPT that keep working toward goals between conversations, now with their own Dotmail email address. |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Apache-2.0 chat app where each bot is a persistent agent with its own model, computer, connected apps and schedules. |
 | [Gemini Agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) | Free proactive Google agent in one continuous conversation that runs background errands, briefs you each morning and flags urgent inbox and calendar items. |
+| [Muse](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/) | Meta personal AI agent on its own cloud computer that keeps working on your goals after you close the app, asking first before it sends email or makes a purchase. | |
 
 ## Background Coding Agents
 
@@ -40,6 +41,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [Cursor Cloud Agents](https://cursor.com) | Cloud coding agents that clone your repo into isolated VMs and work on branches in the background. |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source platform for AI software development agents you can run on your own hardware or cloud. |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Open-source desktop workspace that keeps project tasks across sessions and runs scheduled agent workflows while the computer is awake and Orkas is running. |
+| [Factory Droids](https://factory.ai/product/droids) | Coding agents that plan, write, test and ship code from a natural-language task across terminal, IDE, browser and Slack, with one prompt to a pull request. | |
 
 ## Cloud Agents That Keep Working
 
@@ -63,7 +65,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [DBOS](https://www.dbos.dev) | Durable execution library that stores workflow state in Postgres and resumes from the last step. |
 | [Restate](https://restate.dev) | Durable execution engine that journals each step so long-running agents survive crashes and deploys. |
 | [LangSmith Managed Agents](https://www.langchain.com/langsmith/managed-agents) | LangChain hosted runtime for persistent agents - memory, schedules, channels and durable execution that resumes after crashes and long waits.
-| [Diagrid](https://www.diagrid.io/platform) | Durable execution platform for AI agents that records every model and tool call so runs resume after crashes, restarts and long waits. | |
+| [Diagrid](https://www.diagrid.io/platform) | Durable execution platform for AI agents that records every model and tool call so runs resume after crashes, restarts and long waits. |
 
 ## Contributing
 
