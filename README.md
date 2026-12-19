@@ -1,18 +1,18 @@
 # Awesome Long-Running AI Agents - Persistent AI Agents That Keep Working
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-32-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
 
-A curated list of 32 long-running AI agents - OpenClaw, Hermes Agent, Codex, Devin, Manus and more persistent, always-on and background agents that keep working for hours or days, plus the durable frameworks that keep them alive. Every entry verified.
+A curated list of 33 long-running AI agents - OpenClaw, Hermes Agent, Codex, Devin, Manus and more persistent, always-on and background agents that keep working for hours or days, plus the durable frameworks that keep them alive. Every entry verified.
 
 ## Why This List
 
-AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 32 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 33 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Always-On Personal Agents](#always-on-personal-agents) - 9 always-on personal agents
 - [Background Coding Agents](#background-coding-agents) - 7 background coding agents
-- [Cloud Agents That Keep Working](#cloud-agents-that-keep-working) - 8 cloud agents
+- [Cloud Agents That Keep Working](#cloud-agents-that-keep-working) - 9 cloud agents
 - [Durable Agent Frameworks](#durable-agent-frameworks) - 8 durable frameworks
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -56,6 +56,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [Claude Duet](https://claude.com/product/claude-duet) | Anthropic proactive work agent on its own cloud computer that briefs you each morning and keeps working on tasks while you are away. |
 | [Qoder Bot](https://blog.qoder.com/qbot-launch) | Always-on AI team from Qoder that splits goals across specialist bots on a cloud computer and keeps scheduled work running while your PC is off. |
 | [Perplexity Teammates](https://www.perplexity.ai/hub/products/teammates) | Persistent Perplexity agents that own ongoing work on their own cloud computers, watch Slack, GitHub and Linear, and keep going after the laptop closes, on Max plans |
+| [UseAgent](https://github.com/useagenthq/useagent) | Open-source AI coworkers and Devin alternative that give Claude Code, Codex or OpenCode their own cloud computer, take work from Slack, the web or a schedule, and ask before opening a PR |
 
 ## Durable Agent Frameworks
 
