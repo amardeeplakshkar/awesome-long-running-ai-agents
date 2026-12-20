@@ -1,8 +1,8 @@
 # Awesome Long-Running AI Agents - Persistent AI Agents That Keep Working
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-35-blue.svg)](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents)
 
-A curated list of 33 long-running AI agents - OpenClaw, Hermes Agent, Codex, Devin, Manus and more persistent, always-on and background agents that keep working for hours or days, plus the durable frameworks that keep them alive. Every entry verified.
+A curated list of 35 long-running AI agents - OpenClaw, Hermes Agent, Codex, Devin, Manus and more persistent, always-on and background agents that keep working for hours or days, plus the durable frameworks that keep them alive. Every entry verified.
 
 ## Why This List
 
@@ -10,10 +10,10 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 
 ## Contents
 
-- [Always-On Personal Agents](#always-on-personal-agents) - 9 always-on personal agents
+- [Always-On Personal Agents](#always-on-personal-agents) - 10 always-on personal agents
 - [Background Coding Agents](#background-coding-agents) - 7 background coding agents
 - [Cloud Agents That Keep Working](#cloud-agents-that-keep-working) - 9 cloud agents
-- [Durable Agent Frameworks](#durable-agent-frameworks) - 8 durable frameworks
+- [Durable Agent Frameworks](#durable-agent-frameworks) - 9 durable frameworks
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -30,7 +30,8 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [OpenAI Dots](https://openai.com/index/introducing-dots/) | Always-on personal agents in ChatGPT that keep working toward goals between conversations, now with their own Dotmail email address. |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Apache-2.0 chat app where each bot is a persistent agent with its own model, computer, connected apps and schedules. |
 | [Gemini Agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) | Free proactive Google agent in one continuous conversation that runs background errands, briefs you each morning and flags urgent inbox and calendar items. |
-| [Muse](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/) | Meta personal AI agent on its own cloud computer that keeps working on your goals after you close the app, asking first before it sends email or makes a purchase. |
+| [Muse](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/) | Meta personal AI agent on its own cloud computer that keeps working on your goals after you close the app, asking first before it sends email or makes a purchase. 
+| [hi harness](https://github.com/hi-harness/hi-harness) | Free open-source Apache-2.0 desktop app and background service that turns Codex, Claude Code, OpenCode or OpenClaw into a proactive personal agent with long-running goals, persistent memory and scheduled follow-ups |
 
 ## Background Coding Agents
 
@@ -69,7 +70,8 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [Restate](https://restate.dev) | Durable execution engine that journals each step so long-running agents survive crashes and deploys. |
 | [LangSmith Managed Agents](https://www.langchain.com/langsmith/managed-agents) | LangChain hosted runtime for persistent agents - memory, schedules, channels and durable execution that resumes after crashes and long waits.
 | [Diagrid](https://www.diagrid.io/platform) | Durable execution platform for AI agents that records every model and tool call so runs resume after crashes, restarts and long waits. |
-| [Hindsight](https://github.com/hindsightai/hindsight) | Open-source MIT agent memory system that retains, recalls and reflects so agents learn across sessions instead of just remembering past chats |
+| [Hindsight](https://github.com/hindsightai/hindsight) | Open-source MIT agent memory system that retains, recalls and reflects so agents learn across sessions instead of just remembering past chats | 
+| [Omega](https://github.com/future-agi/omega) | Free open-source Apache-2.0 TypeScript framework for long-running agent teams that keep working for hours or days, survive crashes, remember across sessions and wake on schedules and events |
 
 ## Related Lists
 
