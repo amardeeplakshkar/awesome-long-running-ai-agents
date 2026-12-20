@@ -6,7 +6,7 @@ A curated list of 35 long-running AI agents - OpenClaw, Hermes Agent, Codex, Dev
 
 ## Why This List
 
-AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 33 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud computers and background coding agents let an agent work for hours, sometimes more than a day, while you do something else. This list keeps it simple: 35 long-running AI agent tools, covering always-on personal agents, background coding agents, cloud agents that keep working, and durable agent frameworks. One-shot chatbots and general agent frameworks with no long-running, scheduled or resumable work do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
