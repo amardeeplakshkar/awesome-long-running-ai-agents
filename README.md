@@ -44,7 +44,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [Cursor Cloud Agents](https://cursor.com) | Cloud coding agents that clone your repo into isolated VMs and work in parallel. |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source platform for AI software developers that can work on a task over many steps. |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Open-source desktop workspace that keeps project tasks and coding agents running in the background. |
-| [Factory Droids](https://factory.ai/product/droids) | Coding agents that plan, write, test and ship code, and open a pull request. | |
+| [Factory Droids](https://factory.ai/product/droids) | Coding agents that plan, write, test and ship code, and open a pull request. |
 
 ## Cloud Agents That Keep Working
 
@@ -53,7 +53,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [Manus](https://manus.im) | General AI agent with a persistent cloud computer that plans and builds for hours. |
 | [Genspark](https://www.genspark.ai) | AI workspace with a Super Agent and Claw, an always-on agent on a cloud computer that runs daily tasks and reports back. |
 | [ChatGPT agent](https://openai.com/index/introducing-chatgpt-agent/) | ChatGPT mode that works on a virtual computer, browsing and using tools until the task is done. |
-| [Perplexity Teammates](https://www.perplexity.ai/landing/teammates) | Persistent AI teammates that keep working in the background, with the first one free
+| [Perplexity Teammates](https://www.perplexity.ai/landing/teammates) | Persistent AI teammates that keep working in the background, with the first one free |
 | [Grok Agent](https://x.ai/news/grok-agents) | Agent in the Grok app that works in the background and reports back when done. |
 | [Claude Agent Skills](https://www.anthropic.com/news/agent-skills) | Agent Skills that keep agents working in the background, with a web version that runs long tasks in the cloud. |
 | [Google Jules](https://jules.google.com) | Asynchronous coding agent that works on tasks in the background and opens pull requests. |
@@ -72,7 +72,7 @@ AI agents no longer finish in one reply. Persistent mode, scheduled tasks, cloud
 | [Hatchet](https://github.com/hatchet-dev/hatchet) | Open-source task orchestration platform with durable execution and retries. |
 | [Mastra](https://github.com/mastra-ai/mastra) | Open-source framework for durable agents with workflows, memory and evals. |
 | [E2B](https://e2b.dev) | Cloud sandboxes for long-running code execution with persistent storage. |
-| [LangSmith](https://www.langchain.com/langsmith) | Platform for tracing, testing and monitoring long-running agents, with human review and checkpoints.
+| [LangSmith](https://www.langchain.com/langsmith) | Platform for tracing, testing and monitoring long-running agents, with human review and checkpoints. |
 
 ## Related Lists
 
